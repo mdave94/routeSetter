@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-bg: #0b0d10;
+  --color-surface: #14181d;
+  --color-surface-2: #1c2128;
+  --color-border: #2a313a;
+  --color-text: #e6eaf0;
+  --color-text-muted: #9aa4b2;
+  --color-accent: #7c5cff;
+  --color-accent-fg: #ffffff;
+  --color-success: #3ddc97;
+  --color-danger: #ff5c7a;
+  --color-warning: #f5c451;
+
+  --color-tag-yellow: #ffd23f;
+  --color-tag-green: #3ddc97;
+  --color-tag-blue: #3fa9ff;
+  --color-tag-red: #ff5c5c;
+  --color-tag-black: #1a1a1a;
+  --color-tag-white: #f2f2f2;
+  --color-tag-orange: #ff9747;
+  --color-tag-purple: #a975ff;
+
+  --radius-input: 8px;
+  --radius-card: 12px;
+  --radius-sheet: 16px;
+
+  --font-sans:
+    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+  }
+  body {
+    margin: 0;
+  }
+  /* Make every interactive element have a comfortable touch target */
+  button,
+  a,
+  [role='button'] {
+    touch-action: manipulation;
+  }
+}
